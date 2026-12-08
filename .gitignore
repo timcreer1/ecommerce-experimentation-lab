@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local settings
+.env
+.DS_Store
+.vscode/
+
+# Datasets
+data/raw/*
+data/processed/*
+
+# Generated outputs
+outputs/tables/*
+outputs/figures/*
+
+# Retain directory placeholders
+!.gitkeep
