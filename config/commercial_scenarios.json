@@ -1,0 +1,10 @@
+{
+  "audience_size": 100000,
+  "contribution_margins": [0.30, 0.50, 0.70],
+  "campaign_costs_per_customer": [0.05, 0.10, 0.25, 0.40],
+  "fixed_campaign_cost": 0,
+  "base_case": {
+    "contribution_margin": 0.50,
+    "cost_per_customer": 0.10
+  }
+}
