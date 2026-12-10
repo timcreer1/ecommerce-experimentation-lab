@@ -1,0 +1,20 @@
+{
+  "experiment_name": "Hillstrom Email Marketing Experiment",
+  "randomisation_unit": "customer",
+  "assignment_column": "segment",
+  "control": "No E-Mail",
+  "treatments": ["Mens E-Mail", "Womens E-Mail"],
+  "allocation_ratio": [1, 1, 1],
+  "analysis_population": "intent_to_treat",
+  "outcome_window_days": 14,
+  "primary_metric": "conversion",
+  "secondary_metrics": ["visit", "spend"],
+  "alpha": 0.05,
+  "srm_alpha": 0.001,
+  "target_power": 0.80,
+  "multiple_testing_method": "holm",
+  "planning_baseline_conversion": 0.009,
+  "planning_absolute_mde": 0.003,
+  "bootstrap_iterations": 10000,
+  "random_state": 42
+}
