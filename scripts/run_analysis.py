@@ -14,6 +14,10 @@ import duckdb
 import numpy as np
 import pandas as pd
 
+from src.pipeline_utils import (
+    SQL_DIR, TABLE_DIR, load_config, save_table,
+    save_json, configure_logging
+)
 from statsmodels.stats.multitest import multipletests
 
 from scripts.prepare_data import prepare_data
@@ -377,6 +381,10 @@ def run_commercial_analysis(bootstrap_df, results_df):
 def run_pipeline(download=False):
 
     start = time.perf_counter()
+
+    # Remove stale success metadata from previous runs
+    (TABLE_DIR / "pipeline_run.json").unlink(missing_ok=True)
+
     config = load_config("experiment.json")
 
     control = config["control"]
