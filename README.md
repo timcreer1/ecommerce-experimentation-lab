@@ -3,6 +3,7 @@
 [![Experiment Pipeline CI](https://github.com/timcreer1/ecommerce-experimentation-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/timcreer1/ecommerce-experimentation-lab/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![Licence](https://img.shields.io/badge/License-MIT-green.svg)
+[![Live Dashboard](https://img.shields.io/badge/Streamlit-Live_Dashboard-FF4B4B?logo=streamlit&logoColor=white)](https://ecommerce-experimentation-lab.streamlit.app/)
 
 
 **Randomised experimentation | Applied statistics | Commercial decision intelligence**
