@@ -1,7 +1,9 @@
+# Ecommerce Experimentation Lab — Streamlit theme
 [theme]
 base = "light"
 primaryColor = "#2459CF"
 backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#F4F7FB"
+secondaryBackgroundColor = "#F1F5FA"
 textColor = "#182B49"
 font = "sans serif"
+

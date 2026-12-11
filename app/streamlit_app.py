@@ -67,7 +67,7 @@ st.markdown("""
 }
 
 [data-testid="stMetric"] {
-    min-height: 135px;
+    min-height: 105px;
 }
 
 [data-testid="stMetricValue"] {
