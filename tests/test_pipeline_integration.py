@@ -20,49 +20,6 @@ pytestmark = pytest.mark.skipif(
     reason="Enable with RUN_PIPELINE_INTEGRATION=1"
 )
 
-
-#------------------------------------------------------------------------------
-# Execute pipeline in an isolated project directory
-#------------------------------------------------------------------------------
-@pytest.fixture(scope="module")
-def pipeline_dir(tmp_path_factory):
-
-    run_dir = tmp_path_factory.mktemp("pipeline")
-
-    for folder in ["src", "scripts", "config", "sql"]:
-        shutil.copytree(
-            PROJECT_DIR / folder,
-            run_dir / folder,
-            ignore=shutil.ignore_patterns("__pycache__", "*.pyc")
-        )
-
-    # Reuse the verified local dataset when available
-    raw_path = PROJECT_DIR / "data/raw/hillstrom.csv"
-
-    if raw_path.exists():
-        target = run_dir / "data/raw/hillstrom.csv"
-        target.parent.mkdir(parents=True)
-        shutil.copy2(raw_path, target)
-
-    # Otherwise download and verify the public dataset
-    result = subprocess.run(
-        [
-            sys.executable, "-m",
-            "scripts.run_analysis", "--download"
-        ],
-        cwd=run_dir,
-        capture_output=True,
-        text=True,
-        timeout=180
-    )
-
-    assert result.returncode == 0, (
-        result.stdout + "\n" + result.stderr
-    )
-
-    return run_dir
-
-
 #------------------------------------------------------------------------------
 # Validate generated pipeline outputs
 #------------------------------------------------------------------------------
