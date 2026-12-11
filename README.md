@@ -1,5 +1,10 @@
 # Ecommerce Experimentation Lab
 
+[![Experiment Pipeline CI](https://github.com/timcreer1/ecommerce-experimentation-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/timcreer1/ecommerce-experimentation-lab/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![Licence](https://img.shields.io/badge/License-MIT-green.svg)
+
+
 **Randomised experimentation | Applied statistics | Commercial decision intelligence**
 
 An end-to-end experimentation analytics platform evaluating the incremental impact of ecommerce email marketing campaigns on purchase conversion, customer engagement and revenue.
@@ -194,3 +199,6 @@ Tim Creer
 Master of Data Science — Machine Learning, University of Sydney
 
 [GitHub](https://github.com/timcreer1)
+
+
+
